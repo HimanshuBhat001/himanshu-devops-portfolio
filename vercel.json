@@ -1,15 +1,5 @@
 {
-  "version": 2,
-  "builds": [
-    {
-      "src": "app.py",
-      "use": "@vercel/python"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "app.py"
-    }
-  ]
+  "framework": null,
+  "buildCommand": "mkdir -p dist && cp -R index.html css js assets dist/",
+  "outputDirectory": "dist"
 }
